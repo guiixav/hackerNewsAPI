@@ -1,0 +1,124 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-01-12T00:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:2026.1",
+  "resources": [
+    {
+      "_id": "wrk_hn_api_test",
+      "_type": "workspace",
+      "name": "Hacker News API Test",
+      "description": "Workspace to test the local Hacker News BestStories API"
+    },
+    {
+      "_id": "env_hn_api_test",
+      "_type": "environment",
+      "parentId": "wrk_hn_api_test",
+      "name": "Base Environment",
+      "data": {
+        "base_url": "http://localhost:8080"
+      }
+    },
+    {
+      "_id": "fld_beststories",
+      "_type": "request_group",
+      "parentId": "wrk_hn_api_test",
+      "name": "BestStories"
+    },
+    {
+      "_id": "req_best_10",
+      "parentId": "fld_beststories",
+      "_type": "request",
+      "name": "Get Best Stories (n=10)",
+      "method": "GET",
+      "url": "{{ base_url }}/api/BestStories?n=10",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json",
+          "id": "hdr_accept_1"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1620000000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false
+    },
+    {
+      "_id": "req_best_5",
+      "parentId": "fld_beststories",
+      "_type": "request",
+      "name": "Get Best Stories (n=5)",
+      "method": "GET",
+      "url": "{{ base_url }}/api/BestStories?n=5",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json",
+          "id": "hdr_accept_2"
+        }
+      ],
+      "authentication": {}
+    },
+    {
+      "_id": "req_best_50",
+      "parentId": "fld_beststories",
+      "_type": "request",
+      "name": "Get Best Stories (n=50)",
+      "method": "GET",
+      "url": "{{ base_url }}/api/BestStories?n=50",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json",
+          "id": "hdr_accept_3"
+        }
+      ],
+      "authentication": {}
+    },
+    {
+      "_id": "req_invalid_n",
+      "parentId": "fld_beststories",
+      "_type": "request",
+      "name": "Get Best Stories (invalid n=0)",
+      "method": "GET",
+      "url": "{{ base_url }}/api/BestStories?n=0",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json",
+          "id": "hdr_accept_4"
+        }
+      ],
+      "authentication": {}
+    },
+    {
+      "_id": "req_health",
+      "parentId": "fld_beststories",
+      "_type": "request",
+      "name": "Health / Root",
+      "method": "GET",
+      "url": "{{ base_url }}/",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "text/plain, application/json",
+          "id": "hdr_accept_5"
+        }
+      ],
+      "authentication": {}
+    }
+  ]
+}

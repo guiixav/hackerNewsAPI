@@ -1,0 +1,6 @@
+@Hacker_News_API_Test_HostAddress = http://localhost:5106
+
+GET {{Hacker_News_API_Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

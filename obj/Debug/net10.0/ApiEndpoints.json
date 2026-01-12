@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Hacker_News_API_Test.Controllers.BestStoriesController",
+    "Method": "Get",
+    "RelativePath": "api/BestStories",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "n",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
